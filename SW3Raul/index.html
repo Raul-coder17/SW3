@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial de Service Worker</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --card: #fbfbfd;
+            --text: #1f2937;
+            --muted: #6b7280;
+            --accent: #2563eb;
+            --shadow: rgba(16,24,40,0.06);
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .content {
+            width: 100%;
+            max-width: 560px;
+            background: var(--card);
+            border-radius: 12px;
+            padding: 28px;
+            box-shadow: 0 6px 18px var(--shadow);
+            border: 1px solid rgba(15, 23, 42, 0.04);
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0 0 6px;
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: var(--text);
+        }
+
+        .author {
+            margin-top: 6px;
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--muted);
+        }
+
+        h2 {
+            margin-top: 12px;
+            font-size: 0.95rem;
+            color: var(--muted);
+            font-weight: 400;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #071026;
+                --card: #0b1220;
+                --text: #e6eef8;
+                --muted: #9aa8bf;
+                --accent: #4f9cff;
+                --shadow: rgba(2,6,23,0.6);
+            }
+            .content { border: 1px solid rgba(255,255,255,0.04); }
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <h1>Tutorial de Service Workers</h1>
+        <h1>Raúl Ramírez Rosass</h1>
+        <h2>Matrícula: 22307056</h2>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
